@@ -71,7 +71,7 @@ export default function AvailabilityPopup() {
         onClick={dismiss}
         role="dialog"
         aria-modal="true"
-        aria-label="Disponibilitate septembrie și octombrie"
+        aria-label="Disponibilitate sezonul 2027"
       >
         {/* ── Card ──────────────────────────────────────────────────────── */}
         <div
@@ -109,7 +109,7 @@ export default function AvailabilityPopup() {
           </button>
 
           {/* Eyebrow */}
-          <p className="eyebrow mb-5">Disponibilitate limitată</p>
+          <p className="eyebrow mb-5">Sezonul 2027 · Locuri limitate</p>
 
           {/* Title */}
           <h2
@@ -126,9 +126,8 @@ export default function AvailabilityPopup() {
             className="font-body mb-4"
             style={{ fontSize: '0.92rem', lineHeight: 1.75, color: 'rgba(32, 32, 36,0.75)' }}
           >
-            Mai avem doar câteva date libere pentru{' '}
-            <strong style={{ color: '#202024' }}>septembrie și octombrie</strong>,
-            iar rezervările pentru aceste luni vin cu câteva surprize plăcute
+            Sezonul 2027 se completează rapid. Mai avem <strong style={{ color: '#202024' }}>doar câteva locuri libere</strong>,
+            iar rezervările făcute acum vin cu câteva surprize plăcute
             incluse în pachet.
           </p>
 

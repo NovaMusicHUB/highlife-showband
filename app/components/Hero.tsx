@@ -29,8 +29,8 @@ export default function Hero() {
                 animationFillMode: "forwards",
               }}
             >
-              Facem din evenimentul tău o{" "}
-              <em className="text-accent not-italic">amintire de neuitat</em>
+              Eleganța. Energia.{" "}
+              <em className="text-accent not-italic">Nebunia.</em>
             </h1>
 
             <p
