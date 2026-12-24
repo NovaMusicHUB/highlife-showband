@@ -1,0 +1,13 @@
+packages:
+  - name: api
+    functions:
+      - name: contact
+        runtime: nodejs:default
+        web: true
+        environment:
+          RESEND_API_KEY: "${RESEND_API_KEY}"
+          CONTACT_TO_EMAIL: "${CONTACT_TO_EMAIL}"
+          CONTACT_FROM_EMAIL: "${CONTACT_FROM_EMAIL}"
+        limits:
+          timeout: 10000
+          memory: 128

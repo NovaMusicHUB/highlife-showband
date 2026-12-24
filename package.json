@@ -8,15 +8,13 @@
   "packageManager": "pnpm@9.15.4",
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "build": "next build && node scripts/postbuild.mjs",
     "lint": "eslint"
   },
   "dependencies": {
     "next": "16.5.3",
     "react": "19.2.4",
-    "react-dom": "19.2.4",
-    "resend": "^6.30.0"
+    "react-dom": "19.2.4"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",

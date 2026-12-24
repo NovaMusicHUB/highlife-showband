@@ -1,9 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Static export: plain files on DigitalOcean's free static hosting.
+  // The contact form is handled by functions/packages/api/contact.
+  output: "export",
   images: {
-    // The site serves plain <img> files from /public and never uses next/image,
-    // so the /_next/image resize endpoint stays off (less attack surface).
     unoptimized: true,
   },
 };
